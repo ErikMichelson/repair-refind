@@ -1,0 +1,12 @@
+# Build output
+*.o
+*.efi
+*.so
+
+# Linux temp files
+*~
+*.swp
+*.bak
+
+# IDE files
+.vscode/
